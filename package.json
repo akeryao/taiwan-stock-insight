@@ -1,0 +1,15 @@
+{
+  "name": "taiwan-stock-insight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Taiwan stock technical indicator dashboard powered by FinMind API.",
+  "scripts": {
+    "dev": "netlify dev",
+    "serve": "npx serve .",
+    "check": "node --check netlify/functions/stock.js"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.1",
+    "serve": "^14.2.4"
+  }
+}
